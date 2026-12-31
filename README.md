@@ -2,8 +2,6 @@
 
 Present simple markdown slides inside Neovim. No dependencies, Neovim 0.10+.
 
-Created in [T3 Code](https://t3.codes).
-
 ## Install
 
 With lazy.nvim:
