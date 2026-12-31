@@ -1,5 +1,3 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
-
 # present-nvim
 
 Present simple markdown slides inside Neovim. No dependencies, Neovim 0.10+.
