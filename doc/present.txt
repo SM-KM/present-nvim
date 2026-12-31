@@ -1,0 +1,31 @@
+*present.txt*	Present markdown slides in Neovim
+
+==============================================================================
+COMMANDS						*present-commands*
+
+*:PresentStart*		:PresentStart[!] [file]
+			Present [file], or the current buffer.  With [!] begin
+			at the slide under the cursor.
+*:PresentStop*		Close the presentation.
+*:PresentNext*		:[count]PresentNext
+*:PresentPrev*		:[count]PresentPrev
+*:PresentFirst*		First slide.
+*:PresentLast*		Last slide.
+*:PresentGoto*		:PresentGoto {n}
+*:PresentToc*		Pick a slide from a list.
+*:PresentReload*	Re-read the source, staying on the same slide.
+*:PresentHelp*		Show the keys used while presenting.
+
+==============================================================================
+SLIDES							*present-slides*
+
+Slides are separated by `---` on its own line after a blank line.  A file
+without any is split at `#` and `##` headings.  The heading that opens a slide
+is its title.
+
+==============================================================================
+CONFIGURATION						*present-config*
+
+See `require("present").setup()` in the README.
+
+ vim:tw=78:ts=8:ft=help:norl:
